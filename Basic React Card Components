@@ -1,0 +1,41 @@
+#######Components######
+---------------------------
+++++++++++++++++++++++++++++
+
+function Card() {
+  return (
+    <div id='Outer' className='w-full h-screen bg-zinc-200'>
+        <div id='Inner-1' className='w-52 bg-zinc-100 absolute left-1/2 top-1/2 -translate-x-[50%] -translate-y-[50%] rounded-md overflow-hidden'>
+            <div id='inner-2' className='w-full h-32 bg-zinc-300'>
+                <img className='w-full h-full object-cover' src="https://i.pinimg.com/736x/9b/b4/52/9bb45231c6bb4ce8b579bbc72df4b6e6.jpg" alt="" />
+            </div>
+            <div id='lower-1' className='w-full px-3 py-4'>
+                <h2 className='font semibold'>Sladorn Basics</h2>
+                <p className='text-xs font'>This is a semi-Adult show called as 'We bare bears'.It was first board-casted on CN-Cartoon Network</p>
+            </div>
+        </div>
+    </div>
+  )
+}
+
+export default Card
+```
+
+```jsx
+function App(){
+  const data = ["Harsh", "Anaya", "Prachi", "Jigna"];
+    return(
+      <div>
+        {data.map((elem, index)=>(<div id="Set" className="px-3 py-6 bg-blue-300 rounded-md w-fit">Creation</div>))}
+        
+      {/* <Card /> */}
+        {/* <h1>Hey, ganesha</h1> */}
+        
+    </div>
+       
+    )
+}
+
+export default App;
+  
+```
